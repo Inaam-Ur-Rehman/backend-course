@@ -1,0 +1,24 @@
+info:
+  name: Regsiter
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/auth/register"
+  body:
+    type: form-urlencoded
+    data:
+      - name: name
+        value: Inam
+      - name: email
+        value: inaam@gmail.com
+      - name: password
+        value: "12345678"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
